@@ -170,6 +170,8 @@ jobs:
           merge-multiple: true
       - name: Compile Master Report
         run: python .github/scripts/compile_master_report.py --reports-dir reports --site-dir site
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
