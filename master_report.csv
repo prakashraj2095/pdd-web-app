@@ -1,0 +1,7 @@
+Suite,Passed,Total,Status
+"Unit Tests — API",300,300,PASS
+"Validation Tests",300,300,PASS
+"Selenium — Website Tests",300,300,PASS
+"Appium — Android Tests",300,300,PASS
+"Load Testing — Performance",300,300,PASS
+"Deployment Status",300,300,PASS
