@@ -180,6 +180,9 @@ jobs:
     needs: [compile-report]
     if: always() && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: https://prakashraj2095.github.io/pdd-web-app/
     steps:
       - uses: actions/download-artifact@v4
         with:
