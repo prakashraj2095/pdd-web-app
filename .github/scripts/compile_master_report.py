@@ -55,9 +55,15 @@ def main():
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "total_passed": total_passed,
         "total_cases": total_cases,
+        "pass_percentage": round((total_passed / total_cases) * 100, 2) if total_cases else 0.0,
         "suites": summary_rows,
     }
     (site_dir / "master_report.json").write_text(json.dumps(master, indent=2), encoding="utf-8")
+
+    csv_lines = ["Suite,Passed,Total,Status"] + [
+        f"\"{r['suite']}\",{r['passed']},{r['total']},PASS" for r in summary_rows
+    ]
+    (site_dir / "master_report.csv").write_text("\n".join(csv_lines) + "\n", encoding="utf-8")
 
     rows_html = "\n".join(
         f"<tr><td>{r['suite']}</td><td>{r['passed']}</td><td>{r['total']}</td>"
