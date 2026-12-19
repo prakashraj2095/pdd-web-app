@@ -1,0 +1,133 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@eng.edu",
+      "meta": "B.Tech CS • Sem 8",
+      "passwordHash": "905f40834caa91908586e85c513b6929:1b95f97d4eee7ede88b17bf1c82bc260115feef1336cfc15ce2cff56c527f79f3f50c35c39aeae416afa322d79b9acd6f65308ee1f7d8ad2b7c14ab53bfada71",
+      "workspace": {
+        "streakDays": 14,
+        "bestStreak": 21,
+        "disciplineScore": 92,
+        "pomodoroCyclesCompleted": 3,
+        "goals": [
+          {
+            "id": "g1",
+            "title": "DSA: Graph Traversal Problems",
+            "durationMins": 50,
+            "completed": true
+          },
+          {
+            "id": "g2",
+            "title": "OS: Deadlock & Semaphores Notes",
+            "durationMins": 50,
+            "completed": true
+          },
+          {
+            "id": "g3",
+            "title": "ML: Gradient Descent Revision",
+            "durationMins": 25,
+            "completed": false
+          }
+        ],
+        "subjects": [
+          {
+            "id": "s1",
+            "name": "Data Structures & Algorithms",
+            "weeklyGoalHours": 10,
+            "totalChapters": 16,
+            "completedChapters": 12
+          },
+          {
+            "id": "s2",
+            "name": "Operating Systems",
+            "weeklyGoalHours": 8,
+            "totalChapters": 14,
+            "completedChapters": 9
+          },
+          {
+            "id": "s3",
+            "name": "Machine Learning",
+            "weeklyGoalHours": 7,
+            "totalChapters": 12,
+            "completedChapters": 7
+          },
+          {
+            "id": "s4",
+            "name": "Database Management Systems",
+            "weeklyGoalHours": 5,
+            "totalChapters": 12,
+            "completedChapters": 11
+          }
+        ],
+        "sessions": [
+          {
+            "id": "ses1",
+            "subject": "Data Structures & Algorithms",
+            "dateLabel": "Dec 17, 2026 • 09:30 AM",
+            "durationMins": 50,
+            "status": "completed"
+          },
+          {
+            "id": "ses2",
+            "subject": "Operating Systems",
+            "dateLabel": "Dec 17, 2026 • 08:15 AM",
+            "durationMins": 50,
+            "status": "completed"
+          },
+          {
+            "id": "ses3",
+            "subject": "Machine Learning",
+            "dateLabel": "Dec 16, 2026 • 07:45 PM",
+            "durationMins": 18,
+            "status": "interrupted"
+          },
+          {
+            "id": "ses4",
+            "subject": "Database Management Systems",
+            "dateLabel": "Dec 16, 2026 • 04:00 PM",
+            "durationMins": 90,
+            "status": "completed"
+          },
+          {
+            "id": "ses5",
+            "subject": "Data Structures & Algorithms",
+            "dateLabel": "Dec 15, 2026 • 10:00 AM",
+            "durationMins": 50,
+            "status": "completed"
+          },
+          {
+            "id": "ses6",
+            "subject": "Operating Systems",
+            "dateLabel": "Dec 14, 2026 • 06:30 PM",
+            "durationMins": 25,
+            "status": "completed"
+          }
+        ],
+        "deepWork": {
+          "active": false,
+          "durationMins": 60,
+          "blockedApps": [
+            "Instagram",
+            "YouTube",
+            "Facebook"
+          ]
+        },
+        "planner": {
+          "subject": "Data Structures & Algorithms",
+          "examDate": "2027-01-12",
+          "totalChapters": 16,
+          "dailyHours": 4,
+          "recommendation": "With 26 days remaining and 4 chapters left in DSA, allocate 90m/day to Dynamic Programming and reserve Jan 5–11 for mock tests and spaced revision."
+        },
+        "settings": {
+          "dailyGoalHours": 5,
+          "theme": "Light (Default)",
+          "completionAlerts": true,
+          "dailyReminder": true
+        }
+      }
+    }
+  ]
+}
