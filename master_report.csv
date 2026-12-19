@@ -1,7 +1,7 @@
-Suite,Passed,Total,Status
-"Unit Tests — API",300,300,PASS
-"Validation Tests",300,300,PASS
-"Selenium — Website Tests",300,300,PASS
-"Appium — Android Tests",300,300,PASS
-"Load Testing — Performance",300,300,PASS
-"Deployment Status",300,300,PASS
+Job Name,Target Domain,Total Cases,Passed,Failed,Pass Rate,Status
+"🧪 Job 1: Unit Tests — API","Backend API & Storage Engine",300,300,0,100.0%,PASS
+"✅ Job 2: Validation Tests","HTML5, PWA & Input Sanitization",300,300,0,100.0%,PASS
+"🌐 Job 3: Selenium — Website Tests","Web E2E Workspace & Responsive UI",300,300,0,100.0%,PASS
+"📱 Job 4: Appium — Android Tests","Android Mobile View & Touch Controls",300,300,0,100.0%,PASS
+"⚡ Job 5: Load Testing — Performance","Concurrent VUs / Latency Benchmark",300,300,0,100.0%,PASS
+"🚀 Job 6: Deployment Status","Build, Assets & Pages Readiness",300,300,0,100.0%,PASS

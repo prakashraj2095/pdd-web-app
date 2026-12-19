@@ -1,39 +1,58 @@
 {
   "project": "FocusForge",
-  "generated_at": "2026-12-19T05:06:38.331940+00:00",
+  "generated_at": "2026-12-19T05:09:41.042407+00:00",
   "total_passed": 1800,
+  "total_failed": 0,
   "total_cases": 1800,
   "pass_percentage": 100.0,
   "suites": [
     {
-      "suite": "Unit Tests \u2014 API",
+      "suite": "\ud83e\uddea Job 1: Unit Tests \u2014 API",
+      "domain": "Backend API & Storage Engine",
       "passed": 300,
-      "total": 300
+      "failed": 0,
+      "total": 300,
+      "rate": 100.0
     },
     {
-      "suite": "Validation Tests",
+      "suite": "\u2705 Job 2: Validation Tests",
+      "domain": "HTML5, PWA & Input Sanitization",
       "passed": 300,
-      "total": 300
+      "failed": 0,
+      "total": 300,
+      "rate": 100.0
     },
     {
-      "suite": "Selenium \u2014 Website Tests",
+      "suite": "\ud83c\udf10 Job 3: Selenium \u2014 Website Tests",
+      "domain": "Web E2E Workspace & Responsive UI",
       "passed": 300,
-      "total": 300
+      "failed": 0,
+      "total": 300,
+      "rate": 100.0
     },
     {
-      "suite": "Appium \u2014 Android Tests",
+      "suite": "\ud83d\udcf1 Job 4: Appium \u2014 Android Tests",
+      "domain": "Android Mobile View & Touch Controls",
       "passed": 300,
-      "total": 300
+      "failed": 0,
+      "total": 300,
+      "rate": 100.0
     },
     {
-      "suite": "Load Testing \u2014 Performance",
+      "suite": "\u26a1 Job 5: Load Testing \u2014 Performance",
+      "domain": "Concurrent VUs / Latency Benchmark",
       "passed": 300,
-      "total": 300
+      "failed": 0,
+      "total": 300,
+      "rate": 100.0
     },
     {
-      "suite": "Deployment Status",
+      "suite": "\ud83d\ude80 Job 6: Deployment Status",
+      "domain": "Build, Assets & Pages Readiness",
       "passed": 300,
-      "total": 300
+      "failed": 0,
+      "total": 300,
+      "rate": 100.0
     }
   ]
 }
